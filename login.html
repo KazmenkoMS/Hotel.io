@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Legend Harbor Hotel</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="login">
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">LH</span>
+        <span class="brand-copy">
+          <strong data-hotel-name>Legend Harbor Hotel</strong>
+          <small data-hotel-location>St. Petersburg, Russia</small>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-nav="home">Stay</a>
+        <a href="rooms.html" data-nav="rooms">Rooms</a>
+        <a href="login.html" data-nav="login">Login</a>
+        <a href="register.html" data-register-link>Register</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="hero hero--compact">
+        <p class="eyebrow">Customer access</p>
+        <h2>Sign in to book and manage your stays.</h2>
+      </section>
+
+      <section class="auth-card">
+        <form id="loginForm" class="login-form">
+          <div class="field">
+            <label for="loginEmail">Email</label>
+            <input id="loginEmail" name="email" type="email" required>
+          </div>
+          <div class="field">
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" name="password" type="password" required>
+          </div>
+          <button class="button" type="submit">Login</button>
+        </form>
+        <p class="notice" id="loginMessage" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Need an account? Use the register page and you can book immediately.</p>
+      <p data-hotel-contact>+7 (812) 555-01-24 · reservations@legendharbor.demo</p>
+    </footer>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

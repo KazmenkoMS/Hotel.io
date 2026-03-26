@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | Legend Harbor Hotel</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="admin">
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">LH</span>
+        <span class="brand-copy">
+          <strong data-hotel-name>Legend Harbor Hotel</strong>
+          <small data-hotel-location>St. Petersburg, Russia</small>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-nav="home">Stay</a>
+        <a href="rooms.html" data-nav="rooms">Rooms</a>
+        <a href="my-bookings.html" data-nav="my-bookings" data-auth-only class="is-hidden">My Bookings</a>
+        <a href="admin.html" data-nav="admin" data-admin-only class="is-hidden">Admin</a>
+        <a href="login.html" data-guest-only data-login-link>Login</a>
+        <a href="register.html" data-guest-only data-register-link>Register</a>
+        <a href="#" data-auth-only data-action="logout" class="is-hidden">Logout</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="hero hero--compact">
+        <p class="eyebrow">Admin dashboard</p>
+        <h2>Manage room inventory and review the latest reservations.</h2>
+        <p class="lead">Seed admin account: <strong>manager@legendharbor.demo</strong> / <strong>harbor2026</strong></p>
+      </section>
+
+      <section id="adminContent"></section>
+    </main>
+
+    <footer class="footer">
+      <p>Admin actions update rooms and bookings directly in the database.</p>
+      <p data-hotel-contact>+7 (812) 555-01-24 · reservations@legendharbor.demo</p>
+    </footer>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

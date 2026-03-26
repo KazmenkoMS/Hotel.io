@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Legend Harbor Hotel</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="register">
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">LH</span>
+        <span class="brand-copy">
+          <strong data-hotel-name>Legend Harbor Hotel</strong>
+          <small data-hotel-location>St. Petersburg, Russia</small>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-nav="home">Stay</a>
+        <a href="rooms.html" data-nav="rooms">Rooms</a>
+        <a href="login.html" data-login-link>Login</a>
+        <a href="register.html" data-nav="register">Register</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="hero hero--compact">
+        <p class="eyebrow">Create account</p>
+        <h2>Register once and keep your bookings attached to your profile.</h2>
+      </section>
+
+      <section class="auth-card">
+        <form id="registerForm" class="room-form">
+          <div class="field">
+            <label for="registerName">Full name</label>
+            <input id="registerName" name="fullName" type="text" required>
+          </div>
+          <div class="grid-two">
+            <div class="field">
+              <label for="registerEmail">Email</label>
+              <input id="registerEmail" name="email" type="email" required>
+            </div>
+            <div class="field">
+              <label for="registerPhone">Phone</label>
+              <input id="registerPhone" name="phone" type="tel" required>
+            </div>
+          </div>
+          <div class="grid-two">
+            <div class="field">
+              <label for="registerPassword">Password</label>
+              <input id="registerPassword" name="password" type="password" required>
+            </div>
+            <div class="field">
+              <label for="registerConfirm">Confirm password</label>
+              <input id="registerConfirm" name="confirmPassword" type="password" required>
+            </div>
+          </div>
+          <button class="button" type="submit">Create account</button>
+        </form>
+        <p class="notice" id="registerMessage" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Registration stores your account in the app database and signs you in immediately.</p>
+      <p data-hotel-contact>+7 (812) 555-01-24 · reservations@legendharbor.demo</p>
+    </footer>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

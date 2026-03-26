@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete Booking | Legend Harbor Hotel</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="booking">
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">LH</span>
+        <span class="brand-copy">
+          <strong data-hotel-name>Legend Harbor Hotel</strong>
+          <small data-hotel-location>St. Petersburg, Russia</small>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-nav="home">Stay</a>
+        <a href="rooms.html" data-nav="rooms">Rooms</a>
+        <a href="my-bookings.html" data-nav="my-bookings" data-auth-only class="is-hidden">My Bookings</a>
+        <a href="admin.html" data-nav="admin" data-admin-only class="is-hidden">Admin</a>
+        <a href="login.html" data-guest-only data-login-link>Login</a>
+        <a href="register.html" data-guest-only data-register-link>Register</a>
+        <a href="#" data-auth-only data-action="logout" class="is-hidden">Logout</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="hero hero--compact">
+        <p class="eyebrow">Booking page</p>
+        <h2>Confirm the stay details and store the reservation in the database.</h2>
+        <p class="lead">Bookings are tied to a customer account, so login or registration is part of the final flow.</p>
+      </section>
+
+      <section class="booking-layout">
+        <section class="panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow" style="color: var(--teal);">Guest details</p>
+              <h2>Finish your reservation.</h2>
+            </div>
+            <p class="inline-note">Payment remains intentionally simple in this MVP.</p>
+          </div>
+
+          <form id="bookingForm" class="guest-form">
+            <div class="grid-two">
+              <div class="field">
+                <label for="guestName">Guest full name</label>
+                <input id="guestName" name="guestName" type="text" required>
+              </div>
+              <div class="field">
+                <label for="guestEmail">Email</label>
+                <input id="guestEmail" name="guestEmail" type="email" required>
+              </div>
+            </div>
+
+            <div class="grid-two">
+              <div class="field">
+                <label for="guestPhone">Phone</label>
+                <input id="guestPhone" name="guestPhone" type="tel" required>
+              </div>
+              <div class="field">
+                <label for="comments">Comments</label>
+                <input id="comments" name="comments" type="text" placeholder="Arrival note or request">
+              </div>
+            </div>
+
+            <button class="button" type="submit">Confirm booking</button>
+          </form>
+
+          <p class="notice" id="bookingMessage" aria-live="polite"></p>
+        </section>
+
+        <aside id="bookingSummary"></aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Signed-in customers can review reservations later from My Bookings.</p>
+      <p data-hotel-contact>+7 (812) 555-01-24 · reservations@legendharbor.demo</p>
+    </footer>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
